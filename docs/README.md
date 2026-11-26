@@ -2,7 +2,6 @@
 
 本指南说明如何编写一个自己的技能。
 本指南吸收 Superpowers 的设计，并转换为可执行步骤。
-本文按 ASD-STE100 简化技术英语规则编写（约 80% 符合）。
 
 **读者**：要为自己的代理编写技能的人。
 **目标**：写出的技能能被代理找到、读懂、照做，并在压力下不失效。
@@ -302,7 +301,7 @@ description: Use when about to claim work is complete, fixed, or passing
 
 ## 6. 语言规则
 
-本节规则来自 ASD-STE100。写作时逐条检查。
+本节规则用于保持文档清晰。写作时逐条检查。
 
 ### 6.1 句子
 
@@ -780,7 +779,6 @@ Ruling: <决定> — <理由> — <错了的代价>
 - 本仓库摘要：[superpowers.md](references/superpowers.md)
 - 技能规范：https://agentskills.io/specification
 - Superpowers 写技能方法：`skills/writing-skills/SKILL.md`
-- 简化技术英语：ASD-STE100
 
 ---
 
